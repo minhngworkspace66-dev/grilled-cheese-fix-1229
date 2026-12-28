@@ -1,0 +1,1 @@
+print("Brush sourdough outsides with melted butter, swipe insides with mayonnaise, scatter grated aged cheddar and low-moisture mozzarella, griddle over low heat under a lid until bronzed, rest 90 seconds, and cut only when a gentle press releases no cheese.")
